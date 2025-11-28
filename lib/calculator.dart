@@ -58,7 +58,7 @@ class _Calculator extends State<Calculator> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Dutaro Activity 3"),
+        title: Text("Mendoza Activity 3"),
         backgroundColor: Colors.blue,
       ),
       body: Container(
